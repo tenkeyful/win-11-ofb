@@ -1,7 +1,7 @@
 ! Title: tenkeyful's Personal Filter List
 ! Description: Personal uBO filters for Floorp and Zen Browser.
-! Version: 2.0.7
-! Last modified: 2026-10-29
+! Version: 2.0.8
+! Last modified: 2026-11-03
 ! Expires: 7 days
 ! Homepage: https://github.com/tenkeyful/win-11-ofb
 ! License: https://creativecommons.org/publicdomain/zero/1.0/
@@ -110,6 +110,7 @@ chatgpt.com##.bulk-status { color: var(--darkreader-text--color-text-user-messag
 ! === Claude ===
 ! https://github.com/lugia19/Claude-Usage-Extension
 claude.ai##div.mt-1.ut-sidebar-footer.ut-desktop-footer
+claude.ai##.text-text-000.border-border-400.border.bg-bg-100
 
 ! === Cambridge Dictionary ===
 ! Header
