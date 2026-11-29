@@ -104,8 +104,11 @@ music.youtube.com###primary {position: fixed !important; top: 10% !important; le
 ! == ChatGPT ===
 ! https://greasyfork.org/scripts/584604
 chatgpt.com###bulk-archive-btn
+chatgpt.com###bulk-stop-btn
 chatgpt.com##.bulk-controls-panel-chatgpt { background-color: var(--darkreader-bg--app-color-background-surface-under, var(--darkreader-background-ffffff, #1e1e2e)) !important }
 chatgpt.com##.bulk-status { color: var(--darkreader-text--color-text-user-message, var(--darkreader-text-000000, #e8e6e3)) !important }
+chatgpt.com###bulk-select-all { background-color: var(--darkreader-bg--app-color-background-surface-under, var(--darkreader-background-ffffff, #1e1e2e)) !important; border-color: var(--darkreader-text--color-text-user-message, var(--darkreader-text-000000, #e8e6e3)) !important; }
+chatgpt.com###bulk-controls-panel.bulk-controls-panel-chatgpt .bulk-btn { background: var(--darkreader-bg--app-color-background-surface-under, var(--darkreader-background-ffffff, #1e1e2e)) !important; color: var(--darkreader-text--color-text-user-message, var(--darkreader-text-000000, #e8e6e3)); border-color: var(--darkreader-text--color-text-user-message, var(--darkreader-text-000000, #e8e6e3)) !important; }
 
 ! === Claude ===
 ! https://github.com/lugia19/Claude-Usage-Extension
