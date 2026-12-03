@@ -1,42 +1,22 @@
-@-moz-document url(about:home), url(about:newtab){
-  h1.logo-and-wordmark-wrapper,
-  .logo-and-wordmark-wrapper {
-      display: none !important;
-  }
-  
-  .top-site-outer:hover .tile {
-      background-color: #fff0 !important;
-  }
-  
-  .top-site-outer .tile {
-      background: rgba(255, 255, 255, 0) !important;
-  }
-  
-  .top-site-outer .rich-icon {
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      background-size: cover !important;
-      position: relative !important;
-  }
+@-moz-document url(about:home), url(about:newtab) {
+    /* Floorp logo */
+    h1.logo-and-wordmark-wrapper,
+    .logo-and-wordmark-wrapper {
+        display: none !important;
+    }
 
-  .top-site-icon rich-icon {
-    opacity: 0.25 !important;
-  }
+    /* Shortcut */
+    .top-site-outer .tile {
+        background: rgba(255, 255, 255, 0) !important;
+    }
 
-  .title-label {
-    display: none !important;
-  }
-  
-  .personalizeButtonWrapper button {
-      background-color: transparent !important;
-  }
-  
-  body,
-  .activity-stream,
-  .outer-wrapper,
-  .private-window {
-      scrollbar-width: none !important;
-      overflow: hidden !important;
-  }
+    /* Shortcut titles */
+    .title-label {
+        display: none !important;
+    }
+
+    /* Customize */
+    .personalizeButtonWrapper button {
+        background-color: transparent !important;
+    }
 }
