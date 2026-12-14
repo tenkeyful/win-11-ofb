@@ -579,7 +579,7 @@ W
 
 ⚬ File Explorer
 
-⚬ Start Menu (Windows keeps fucking breaks the layout every time I installed an update, this is my 5th time updating it)
+⚬ Start Menu (Windows keeps fucking breaks the layout every time I installed an update, this is the fucking 6th time updating it)
 ```
 {
   "theme": "Windows11_Metro10",
@@ -593,13 +593,10 @@ W
   "themeResourceVariables[0]": "",
   "controlStyles[0].target": "Windows.UI.Xaml.Controls.ScrollViewer",
   "controlStyles[0].styles[0]": "VerticalScrollBarVisibility=Hidden",
-  "controlStyles[1].target": "StartMenu.PinnedList",
-  "controlStyles[1].styles[0]": "Margin=0,0,0,0",
-  "controlStyles[1].styles[1]": "Height=465",
-  "controlStyles[2].target": "Microsoft.UI.Xaml.Controls.DropDownButton",
-  "controlStyles[2].styles[0]": "Margin=0,0,225,0",
-  "controlStyles[3].target": "Windows.UI.Xaml.Controls.Primitives.ToggleButton",
-  "controlStyles[3].styles[0]": "Visibility=Collapsed"
+  "controlStyles[1].target": "Microsoft.UI.Xaml.Controls.DropDownButton",
+  "controlStyles[1].styles[0]": "Margin=0,0,225,0",
+  "controlStyles[2].target": "Windows.UI.Xaml.Controls.Primitives.ToggleButton",
+  "controlStyles[2].styles[0]": "Visibility=Collapsed"
 }
 ```
 ⚬ Taskbar
