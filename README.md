@@ -385,6 +385,7 @@ Z
 	- `about:settings`
 	- `about:addons` → Themes
 	- `about:addons` → Extensions
+	- `about:keyboard`
 	- `about:home`
 	- Customize Toolbar...
 	- Bookmarks Toolbar → Open All in Tabs `(to load all favicons in bookmarks)`
