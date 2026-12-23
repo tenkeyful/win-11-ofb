@@ -272,8 +272,7 @@ B
 C
 - Calculator
 - ChatGPT
-- [Claude](https://claude.com/download)
-- [Context Menu Manager](https://github.com/BluePointLilac/ContextMenuManager/releases)
+- Claude
 
 D
 - [DefenderUI](https://cyberlock.global/DefenderUI.aspx)
