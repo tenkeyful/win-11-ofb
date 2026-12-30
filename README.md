@@ -275,34 +275,30 @@ C
 - Claude
 
 D
-- [DefenderUI](https://cyberlock.global/DefenderUI.aspx)
 - [Discord](https://discord.com/download)
 	- [Vencord](https://vencord.dev/download)
 	- [BetterDiscord](https://betterdiscord.app/themes)
-- Dropshelf
 
 E
-- Energy Star X
 - [Everything](https://voidtools.com/downloads)
 
 F
-- [File Converter](https://file-converter.io/download.html)
-- FluentFlyout
 - [FxSound](https://fxsound.com/download)
 
 G
 - [GIMP](https://gimp.org/downloads)
 	- [Resynthesizer](https://gimpchat.com/viewtopic.php?f=7&t=21535#p294979)
+- [Git](https://git-scm.com/install/windows)
+
+H
+- Hermes Agent
 
 I
-- [Icaros](https://github.com/Xanashi/Icaros/releases)
 - [Image Glass](https://imageglass.org/releases)
 	- [WinUI3 Dark](https://imageglass.org/theme/winui3-dark-mizan-53)
 
-K
-- [Kdenlive](https://kdenlive.org/download)
-
 M
+- [Meld](https://meldmerge.org/)
 - [MinGW (VS Code)](https://code.visualstudio.com/docs/cpp/config-mingw)
 - [MKVToolNix](https://mkvtoolnix.download/downloads.html#windows)
 
@@ -313,12 +309,10 @@ N
 
 O
 - [Office 2021](https://microsoft.com/en-us/microsoft-365/download-office#download) [🔍︎](#afterthought "Afterthought")
-- OnionMedia
 
 P
 - Paint
-- [PDF24 Creator](https://tools.pdf24.org/en/creator#download) [🔍︎](#afterthought "Afterthought")
-- PowerToolbox
+- Perplexity
 - [PowerToys](https://github.com/microsoft/PowerToys/releases)
 - [Proton Pass](https://proton.me/pass/download)
 - [Proton VPN](https://protonvpn.com/download)
@@ -331,23 +325,16 @@ Q
 	- [ayuDark](https://github.com/maboroshin/qBittorrentDarktheme/releases)
 - [QuickCPU](https://coderbag.com/product/quickcpu)
 
-R
-- Radiograph
-
 S
 - Screenbox
-- [SDelete](https://learn.microsoft.com/en-us/sysinternals/downloads/sdelete)
-	- [SDelete Gui](https://github.com/Tulpep/SDelete-Gui/releases)
-- [Send to Kindle](https://amazon.com/sendtokindle/pc)
-- Skyline Weather
 - Snipping Tool
-- Sound Recorder
+- [SquirrelDisk](https://www.squirreldisk.com/)
+- [Stirling PDF](https://www.stirling.com/download) [🔍︎](#afterthought "Afterthought")
 
 T
 - Terminal
 - [Thio's Background App Notifier](github.com/ThioJoe/Thio-Background-App-Notifier/releases)
 - [TI Connect CE](https://education.ti.com/en/software/update/84-ce-software-update)
-- TranslucentTB
 
 U
 - UniGetUI
@@ -358,16 +345,14 @@ V
 - [Visual Studio Code](https://code.visualstudio.com/download)
 
 W
+- WinDbg
+- Windows File Recovery
 - [Windhawk](https://windhawk.net)
 - [WinfrGUI](https://winfr.org/download.html)
-- [WizTree](https://diskanalyzer.com/download)
 - [Writing Tools](https://github.com/theJayTea/WritingTools)
 
 X
 - [X-Mouse Button Control](https://xmousebuttoncontrol.com/download-for-windows)
-
-Y
-- [Youtube Music Desktop App](https://ytmdesktop.app)
 
 Z
 - [Zalo](https://zalo.me/pc)
@@ -783,7 +768,7 @@ W
 
 	 - Freemium ones have the bells and whistles like modern UI, smooth scrolling, and AI assistant.
 	 - Meanwhile, completely free ones have a certain rustic charm and embrace minimalism.
-	 - FYI, I'm currently using PDF24 and have used Foxit PDF Reader, Wondershare PDFelement, and PDFgear before. The last one was pleasantly nice but it was slow when launching it after opening a PDF file and lacked support for thumbnail previews.
+	 - FYI, I'm currently using Stirling PDF and have used Foxit PDF Reader, Wondershare PDFelement, PDFgear, and PDF24 before. The last one was 100% free but the UI isn't modern.
 
 > [!NOTE]
 > Even though this guide is for my personal use for Windows reinstallation, hopefully you guys find it informative and beneficial. Enjoy using Windows! ヾ(•ω•`)o
