@@ -312,6 +312,7 @@ O
 
 P
 - Paint
+- PDF24 [🔍︎](#afterthought "Afterthought")
 - Perplexity
 - [PowerToys](https://github.com/microsoft/PowerToys/releases)
 - [Proton Pass](https://proton.me/pass/download)
@@ -329,7 +330,6 @@ S
 - Screenbox
 - Snipping Tool
 - [SquirrelDisk](https://www.squirreldisk.com/)
-- [Stirling PDF](https://www.stirling.com/download) [🔍︎](#afterthought "Afterthought")
 
 T
 - Terminal
@@ -768,7 +768,7 @@ W
 
 	 - Freemium ones have the bells and whistles like modern UI, smooth scrolling, and AI assistant.
 	 - Meanwhile, completely free ones have a certain rustic charm and embrace minimalism.
-	 - FYI, I'm currently using Stirling PDF and have used Foxit PDF Reader, Wondershare PDFelement, PDFgear, and PDF24 before. The last one was 100% free but the UI isn't modern.
+	 - FYI, I'm currently using PDF24 and have used Foxit PDF Reader, Wondershare PDFelement, PDFgear, and Stirling PDF before. The last one has nice UI but doesn't support thumbnail preview in File Explorer.
 
 > [!NOTE]
 > Even though this guide is for my personal use for Windows reinstallation, hopefully you guys find it informative and beneficial. Enjoy using Windows! ヾ(•ω•`)o
